@@ -44,6 +44,7 @@ Cada commit representa una clase o concepto aprendido.
 ![micro:bit](https://img.shields.io/badge/micro:bit-00ED00?style=flat-square&logo=micro:bit&logoColor=black)
 ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
 ![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=flat-square&logo=cisco&logoColor=white)
+![MikroTik](https://img.shields.io/badge/MikroTik-CC2936?style=flat-square&logo=mikrotik&logoColor=white)
 
 **Herramientas**
 
