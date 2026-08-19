@@ -2,17 +2,9 @@
 
 # print("Hola mundo!")  🖖🏻
 
-Estudiante de Redes y Software
-
 </div>
 
-## Sobre mí
-
-* Cada proyecto en este GitHub representa algo que aprendí, rompí, entendí o reconstruí.
-* Registro el proceso: decisiones, errores y soluciones.  
-* Creo que documentar es parte de aprender.
-
-Áreas que estoy explorando actualmente:
+## Áreas que estoy explorando actualmente
 - Desarrollo full stack
 - Redes, electrónica, drones y proyectos DIY
 
