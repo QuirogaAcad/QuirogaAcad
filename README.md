@@ -1,8 +1,8 @@
 <div align="center">
 
-# Gabo
+# `sudo make it work`
 
-Software & Redes · Self-hosting · `sudo make it work`
+<sub>Software & Redes · Self-hosting · Linux</sub>
 
 </div>
 
