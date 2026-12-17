@@ -2,7 +2,7 @@
 
 # Gabo
 
-Desarrollo full stack · Infraestructura Linux · Hardware
+Software & Redes · Self-hosting · `sudo make it work`
 
 </div>
 
