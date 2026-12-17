@@ -2,7 +2,7 @@
 
 # `sudo make it work`
 
-<sub>Software & Redes · Self-hosting · Linux</sub>
+<sub>Desarrollo de software · Redes · Infraestructura Linux</sub>
 
 </div>
 
