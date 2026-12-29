@@ -8,6 +8,20 @@ Desarrollo de software · Redes · Infraestructura Linux
 
 ---
 
+## Proyecto destacado
+
+<a href="https://quirogaacad.github.io/motor-ISO/"><img align="left" src="motor-iso.gif" width="136" alt="El dummy de motor-ISO saltando sobre un pedacito de pista"></a>
+
+### [motor-ISO](https://github.com/QuirogaAcad/motor-ISO)
+
+Motor isométrico para hacer juegos que corren en el navegador. Mundos de bloques, pixel art y un dummy que se lleva todo por delante.
+
+TypeScript · PixiJS · Código abierto
+
+**[▶ Jugar la demo](https://quirogaacad.github.io/motor-ISO/)** · [Ver el código](https://github.com/QuirogaAcad/motor-ISO)
+
+<br clear="left">
+
 ## Stack
 
 **Frontend**
