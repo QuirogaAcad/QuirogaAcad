@@ -10,7 +10,7 @@ Desarrollo de software · Redes · Infraestructura Linux
 
 ## Proyecto destacado
 
-<a href="https://quirogaacad.github.io/motor-ISO/"><img align="left" src="motor-iso.gif" width="136" alt="El dummy de motor-ISO saltando sobre un pedacito de pista"></a>
+<a href="https://quirogaacad.github.io/motor-ISO/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="motor-iso.png"><img align="left" src="motor-iso.webp" width="156" alt="El dummy de motor-ISO saltando sobre un pedacito de pista"></picture></a>
 
 ### [motor-ISO](https://github.com/QuirogaAcad/motor-ISO)
 
